@@ -1,0 +1,6 @@
+# ──────────────────────────────────────────────────────────────
+#  .env.example  —  Copy this file to ".env" and fill in your key
+#  NEVER commit the real .env file to version control.
+# ──────────────────────────────────────────────────────────────
+
+OPENAI_API_KEY=sk-proj-your_openai_api_key_here

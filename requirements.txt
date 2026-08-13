@@ -1,0 +1,5 @@
+# requirements.txt — Day 8: Building AI Apps with the OpenAI API
+# Install with:  pip install -r requirements.txt
+
+openai>=1.0.0        # Official OpenAI Python SDK (v1.x+ — new client syntax)
+python-dotenv>=1.0.0 # Loads environment variables from a .env file
