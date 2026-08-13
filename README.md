@@ -1,4 +1,4 @@
-# 🤖 Day 8 — Building AI Apps with OpenAI API
+#  Day 8 — Building AI Apps with OpenAI API
 
 > **Knots AI Engineering Foundation · Cohort 1**
 > Multi-turn prompting, system personas & temperature exploration using the OpenAI ChatCompletions API.
